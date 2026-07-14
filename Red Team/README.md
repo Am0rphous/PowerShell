@@ -1,5 +1,8 @@
 ## Resources
 
+
+- https://screetsec.com/blog/offensive-powershell-for-red-teamer-with-defense-evastion-techniques
+
 - [Adversary Tactics: PowerShell](https://github.com/specterops/at-ps) - Adversary Tactics - PowerShell Training 
 - [AtomicTestHarnesses](https://github.com/redcanaryco/AtomicTestHarnesses) - Public Repo for Atomic Test Harness.
 - [Collection of tools to exploit Windows](https://github.com/Hack-with-Github/Windows)
