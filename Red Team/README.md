@@ -1,8 +1,13 @@
 ## Resources
 
+```powershell
+powershell.exe  -w h -nop -ep bypass -File myscript.ps1
+-w h starter med vinduet skjult
+-nop starter uten å laste inn PowerShell-profilen
+-ep bypass omgår PowerShells kjøringspolicy for denne kjøringen
+```
 
 - https://screetsec.com/blog/offensive-powershell-for-red-teamer-with-defense-evastion-techniques
-
 - [Adversary Tactics: PowerShell](https://github.com/specterops/at-ps) - Adversary Tactics - PowerShell Training 
 - [AtomicTestHarnesses](https://github.com/redcanaryco/AtomicTestHarnesses) - Public Repo for Atomic Test Harness.
 - [Collection of tools to exploit Windows](https://github.com/Hack-with-Github/Windows)
