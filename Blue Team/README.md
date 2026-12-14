@@ -8,13 +8,13 @@
 - [PSDecode](https://github.com/R3MRUM/PSDecode) - PowerShell script for deobfuscating encoded PowerShell scripts.
 - [Revoke-Obfuscation](https://github.com/danielbohannon/Revoke-Obfuscation) - PowerShell Obfuscation Detection Framework.
 - base64
-````powershell
-#!/usr/local/bin/pwsh
-$Text = ‘Hemmelig tekst, woop woop’
-$Bytes = [System.Text.Encoding]::Unicode.GetBytes($Text)
-$EncodedText =[Convert]::ToBase64String($Bytes)
-$EncodedText
-````
+  ```powershell
+  #!/usr/local/bin/pwsh
+  $Text = ‘Hemmelig tekst, woop woop’
+  $Bytes = [System.Text.Encoding]::Unicode.GetBytes($Text)
+  $EncodedText =[Convert]::ToBase64String($Bytes)
+  $EncodedText
+  ```
 
 ## Forensics
 - [Sparrow](https://github.com/cisagov/Sparrow) - Sparrow.ps1 was created by CISA's Cloud Forensics team to help detect possible compromised accounts and applications in the Azure/m365 environment.
@@ -24,6 +24,8 @@ $EncodedText
 - [Fusion](https://github.com/awaescher/Fusion) - A modern alternative to the Microsoft Assembly Binding Log Viewer (FUSLOGVW.exe) 
 - [Kansa](https://github.com/davehull/Kansa) - A Powershell incident response framework.
 - [PersistenceSniper](https://github.com/last-byte/PersistenceSniper) - Powershell script that can be used by Blue Teams, Incident Responders and System Administrators to hunt persistences implanted in Windows machines.
+- NemesIIS
+  - https://github.com/valystrum/Valystrum-NemesIIS-Hunt
 
 ## Monitoring
 - [EventList](https://www.powershellgallery.com/packages/EventList/2.0.0) - Install-Module -Name EventList 
